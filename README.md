@@ -3,6 +3,9 @@
 </p>
 
 <p align="center">
+    <a href="https://reforger.armaplatform.com/workshop/7564ACE8CEDD1F2A">
+        <img src="https://img.shields.io/badge/Workshop-Arma%20Reforger-orange.svg?style=flat-square" alt="GRAD Quick Slot Interrupt on the Workshop">
+    </a>
     <a href="https://www.bohemia.net/community/licenses/arma-public-license">
         <img src="https://img.shields.io/badge/License-APL-red.svg?style=flat-square" alt="GRAD Quick Slot Interrupt License">
     </a>
