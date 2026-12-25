@@ -51,7 +51,6 @@ Only key presses on the quick bar are redirected. Scripts that call `UseItem` th
 - Workshop: https://reforger.armaplatform.com/workshop/7564ACE8CEDD1F2A
 - Discord: https://discord.com/invite/ZDqp45q
 - Website: https://gruppe-adler.de/home
-- Forum: https://forum.gruppe-adler.de
 
 ## License
 GRAD Quick Slot Interrupt is licensed under the [Arma Public License (APL)](https://www.bohemia.net/community/licenses/arma-public-license).
