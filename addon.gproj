@@ -1,0 +1,8 @@
+GameProject {
+ ID "GRAD-QuickSlotInterrupt"
+ GUID "7564ACE8CEDD1F2A"
+ TITLE "GRAD Quick Slot Interrupt"
+ Dependencies {
+  "58D0FB3206B6F859"
+ }
+}
