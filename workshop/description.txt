@@ -1,0 +1,25 @@
+Pressed the wrong quick slot? Just press the right one: the last key wins, even while another item is still being drawn. In the unmodded game, the second key press is ignored and you have to wait until the wrong weapon is out.
+
+
+FEATURES
+
+- Works with weapons, grenades and gadgets, such as bandages or the compass
+- Also works with items in a pouch or backpack
+- Correct yourself as often as you like
+- Pressed a gadget by mistake? Press a weapon to cancel it.
+- Pressed a weapon by mistake? Press a gadget right after it and you keep the weapon you had.
+- You can choose a gadget while a flare or mine is being drawn. The unmodded game ignores that key press.
+
+
+GOOD TO KNOW
+
+- Both the server and the players need the mod. Players download it when they join.
+- This is not a faster way to switch weapons. The new weapon still plays its full draw animation.
+- Nothing changes in vehicles and turrets, or while you are using an item, for example a bandage.
+- No settings, no dependencies.
+
+
+LINKS
+
+GitHub: https://github.com/gruppe-adler/QuickSlotInterrupt
+Gruppe Adler, a German Arma community: https://gruppe-adler.de
